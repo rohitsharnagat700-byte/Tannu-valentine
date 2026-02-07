@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Week for Tannu ❤️</title>
+<style>
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: linear-gradient(135deg, #ff5f8f, #ff9a9e);
+color: white;
+text-align: center;
+min-height: 100vh;
+}
+.container {
+padding: 20px;
+}
+h1 {
+margin-bottom: 10px;
+}
+.day-btn {
+background: rgba(255,255,255,0.2);
+border: none;
+color: white;
+padding: 12px;
+margin: 8px 0;
+width: 100%;
+max-width: 350px;
+border-radius: 25px;
+font-size: 16px;
+cursor: pointer;
+}
+.day-btn:hover {
+background: rgba(255,255,255,0.35);
+}
+.message {
+display: none;
+margin-top: 20px;
+background: rgba(0,0,0,0.2);
+padding: 20px;
+border-radius: 20px;
+font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Hey Tannu ❤️</h1>
+<p>This Valentine Week is only for you 💕<br>Click each day 👇</p>
+
+<button class="day-btn" onclick="showMsg('rose')">🌹 Rose Day</button>
+<button class="day-btn" onclick="showMsg('propose')">💍 Propose Day</button>
+<button class="day-btn" onclick="showMsg('chocolate')">🍫 Chocolate Day</button>
+<button class="day-btn" onclick="showMsg('teddy')">🧸 Teddy Day</button>
+<button class="day-btn" onclick="showMsg('promise')">🤞 Promise Day</button>
+<button class="day-btn" onclick="showMsg('hug')">🤗 Hug Day</button>
+<button class="day-btn" onclick="showMsg('kiss')">😘 Kiss Day</button>
+<button class="day-btn" onclick="showMsg('valentine')">❤️ Valentine’s Day</button>
+
+<div id="message" class="message"></div>
+</div>
+
+<script>
+function showMsg(day) {
+const messages = {
+rose: "🌹 Tannu, this rose is a symbol of my love for you — fresh, pure, and forever blooming just for you.",
+propose: "💍 If loving you is a choice, I’ll choose you again and again. Tannu, will you always be mine?",
+chocolate: "🍫 Like chocolate sweetens life, you sweetened my world just by being in it.",
+teddy: "🧸 When I can’t hug you, imagine this teddy carrying all my warmth and love to you.",
+promise: "🤞 I promise to stand by you, annoy you, love you, and choose you every single day.",
+hug: "🤗 This hug is to remind you that no matter what happens, you always have me.",
+kiss: "😘 A kiss to seal all my feelings, emotions, and love just for you, Tannu.",
+valentine: "❤️ Happy Valentine’s Day my love. You are my today, my tomorrow, and my forever."
+};
+
+document.getElementById("message").style.display = "block";
+document.getElementById("message").innerText = messages[day];
+}
+</script>
+
+</body>
+</html>
